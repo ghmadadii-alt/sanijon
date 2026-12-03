@@ -1,1 +1,2 @@
 #v2box subscription
+https://raw.githubusercontent.com/ghmadadii-alt/sanijon/refs/heads/main/README.md
